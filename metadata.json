@@ -1,0 +1,6 @@
+{
+  "name": "Panhasas Hin Portfolio",
+  "description": "Personal portfolio landing page website for Panhasas Hin, Senior UX/UI Designer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
